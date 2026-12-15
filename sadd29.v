@@ -47,3 +47,10 @@ module sadd29(clk, rst, pload, adata, bdata, enable, pout);
         end
     end
 endmodule
+
+module full_adder_1bit(a,b,ci,s,co);
+    input a,b,ci;
+    output s,co;
+    assign s = (a^b^ci);
+    assign co = ((a&b) | (b&ci) | (ci & a));
+endmodule
